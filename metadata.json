@@ -1,0 +1,6 @@
+{
+  "name": "JOÃO LAYON — LAYON DEV",
+  "description": "Sistemas, automações e produtos digitais com IA por João Layon.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
